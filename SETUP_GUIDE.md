@@ -17,7 +17,11 @@ cd fleet-energy-ingestion
 docker-compose up --build
 ```
 
-3. Wait for both services to start (about 30 seconds)
+3. For Dummy Data Run on Local
+```bash
+npm install
+npm run simulate
+```
 
 4. Verify the application is running:
 ```bash

@@ -347,5 +347,17 @@ Energy Loss: 100.0 - 85.0 = 15.0 kWh
 
 ---
 
+## Performance Testing
+
+### Application Performance Test (All Platforms)
+```bash
+npm run perf:test
+```
+
+### Requirements
+- Docker Desktop must be running
+- Database container must be healthy
+- At least some data in the database (run `npm run simulate 1` first)
+
 
 **Built with:** NestJS, TypeORM, PostgreSQL, Docker
